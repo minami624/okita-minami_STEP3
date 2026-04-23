@@ -1,0 +1,145 @@
+body{
+    font: "Yu Gothic","Helvetica","sans-serif";
+    background-color: #faf8f5;
+    color: #333;
+    line-height: 1.2;
+    margin: 0;
+    padding: 0;
+}
+
+main,section,header,footer,nav{
+    padding: 2px;
+}
+
+header{
+    background-color: rgb(46, 105, 46);
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+}
+
+nav{
+    background-color:rgb(46, 105, 46);
+}
+
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 2;
+    padding-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: rgb(194, 204, 193);
+}
+
+section h2{
+    color: rgb(46, 105, 46) ;
+    border-bottom: 3px solid rgb(187, 218, 187);
+    width: 110px;
+    margin:20px auto ;
+    text-align: center;
+    padding-bottom: 12px;
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+
+#section1 p{
+    color: #333;
+    text-align: center;
+    line-height:1.6 ;
+    margin-bottom: 40px;
+}
+
+.center-img{
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    display: block;
+    margin: 10px auto;
+}
+
+.menu-list{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card{
+    width: 200px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.card img{
+    width: 90px;
+    margin-bottom: 10px;
+}
+
+.card p{
+    font-size: 14px;
+}
+
+form{
+    margin-top: 20px;
+    width: 400px;
+    margin: 0 auto;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select
+button{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button{
+    background-color: rgb(46, 105, 46);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(6, 78, 6);
+}
+
+label{
+    display: block;
+    padding-top: 5px;
+}
+
+footer{
+    background-color: rgb(46, 105, 46);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    padding-top: 30px;
+    margin-top: 40px;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TNG CAFE</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>TNG CAFE</h1>
+        <p><em>心安らぐ一杯をあなたに</em></p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#section1">About Us</a></li>
+            <li><a href="#section2">Menu</a></li>
+            <li><a href="#section3">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="section1">
+            <h2>About Us</h2>
+            <p>TNGCafeは自然の香りに包まれたリラックス空間を提供しています。<br>
+                自然焙煎コーヒーと手作りスイーツで、穏やかな時間をお過ごしください。</p>
+            <img src="カフェ画像.jpg" alt="カフェの写真" class="center-img" width="300">
+        </section>
+        <section id="section2">
+            <h2>Menu</h2>
+            <div class="menu-list">
+                <div class="card">
+                    <img src="コーヒー.png" alt="コーヒー" width="300">
+                    <p>ブレンドコーヒー</p>
+                </div>
+                <div class="card">
+                    <img src="ベイクドチーズケーキ.png" alt="ケーキ" width="300">
+                    <p>ベイクドチーズケーキ</p>
+                </div>
+                <div class="card">
+                    <img src="カフェラテ.png" alt="ラテ" width="300">
+                    <p>カフェラテ</p>
+                </div>
+            </div>
+        </section>
+        <section id="section3">
+            <h2>Contact</h2>
+            <form action="#" method="post">
+                <label for="name">お名前：</label><br>
+                <input type="text" id="name" name="name"><br>
+                <label for="email">メールアドレス：</label><br>
+                <input type="email" id="email" name="email"><br>
+                <label for="message">お問い合わせ内容：</label><br>
+                <textarea id="message" name="message" rows="4" cols="40"></textarea><br>
+                <button type="submit">送信</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 TNG Cafe</p>
+    </footer>
+</body>
+</html>
